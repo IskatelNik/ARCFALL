@@ -1,0 +1,10 @@
+build/
+out/
+.vs/
+results/
+delivery/
+materials/
+archive/
+design/
+/Курсовой проект МФП.pdf
+.chart-data-*/
